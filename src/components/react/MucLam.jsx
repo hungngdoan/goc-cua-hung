@@ -165,6 +165,13 @@ const PROVERBS = [
     tag: "Nghịch cảnh",
   },
   {
+    icon: "🪣",
+    text: "Nước trong rửa mặt, nước đục rửa chân",
+    meaning:
+      "Nước trong thì rửa mặt, nước đục vẫn rửa được chân. Hoàn cảnh nào, con người nào cũng có chỗ dùng; biết thích nghi thì hơn ngồi than phiền. Gốc từ bài Ngư phụ (Sở từ): “滄浪之水清兮，可以濯吾纓；滄浪之水濁兮，可以濯吾足” (nước sông Thương Lãng trong thì giặt dải mũ, đục thì rửa chân).",
+    tag: "Thích nghi",
+  },
+  {
     icon: "🏞️",
     text: "Đồng Đăng có phố Kỳ Lừa,\nCó nàng Tô Thị, có chùa Tam Thanh.",
     meaning:
