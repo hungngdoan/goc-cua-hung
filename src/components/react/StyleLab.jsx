@@ -548,19 +548,41 @@ export default function VietnameseBlogStyleLab() {
                                         className={`mt-3 max-w-3xl space-y-3 text-base leading-8 ${post.centered ? "mx-auto" : ""}`}
                                         style={{ color: style.textSoft }}
                                       >
-                                        {bodyBlocks.map((paragraph) => (
-                                          <p key={paragraph}>
-                                            {paragraph
-                                              .split("\n")
-                                              .map((line, lineIndex, lines) => (
-                                                <React.Fragment key={line}>
-                                                  {line}
-                                                  {lineIndex <
-                                                    lines.length - 1 && <br />}
-                                                </React.Fragment>
-                                              ))}
-                                          </p>
-                                        ))}
+                                        {/* A paragraph is a string, or
+                                            { text, source } when it needs a
+                                            credit line set apart on the
+                                            right (e.g. a quoted saying). */}
+                                        {bodyBlocks.map((block) => {
+                                          const paragraph =
+                                            typeof block === "string"
+                                              ? block
+                                              : block.text;
+                                          const source =
+                                            typeof block === "string"
+                                              ? null
+                                              : block.source;
+                                          return (
+                                            <p key={paragraph}>
+                                              {paragraph
+                                                .split("\n")
+                                                .map((line, lineIndex, lines) => (
+                                                  <React.Fragment key={line}>
+                                                    {line}
+                                                    {lineIndex <
+                                                      lines.length - 1 && <br />}
+                                                  </React.Fragment>
+                                                ))}
+                                              {source && (
+                                                <span
+                                                  className="mt-1 block text-right text-sm italic leading-6"
+                                                  style={{ color: style.textMuted }}
+                                                >
+                                                  ~ {source}
+                                                </span>
+                                              )}
+                                            </p>
+                                          );
+                                        })}
                                       </div>
                                     )}
                                     {post.lesson && (
