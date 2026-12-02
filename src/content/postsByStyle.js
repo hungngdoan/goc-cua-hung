@@ -2,6 +2,50 @@ import { monkeyParadoxPost } from "./monkeyParadox.js";
 
 export const postsByStyle = {
   den_dau: [
+    // Each quote was traced to the earliest source found (Dec 2026); the
+    // same set, with fuller notes, is on hung-blog's quotes page. The
+    // reputation quote's second sentence is first attested in The Tao of
+    // Warren Buffett (2006), so its source line names both.
+    {
+      title: "Warren Buffett",
+      date: "1/12/2026",
+      type: "Danh ngôn",
+      seal: "WB",
+      sealLarge: true,
+      body: [
+        {
+          text: '"The best investment you can make is an investment in yourself."\n"The more you learn, the more you\'ll earn."',
+          source: "Phỏng vấn Yahoo Finance, 2013",
+        },
+        {
+          text: '"Be fearful when others are greedy, and be greedy when others are fearful."',
+          source: "The New York Times, 2008",
+        },
+        {
+          text: '"Risk comes from not knowing what you\'re doing."',
+          source: "Omaha World-Herald, 1994",
+        },
+        {
+          text: '"You can\'t make a good deal with a bad person."',
+          source: "Đại hội cổ đông Berkshire Hathaway, 1995",
+        },
+        {
+          text: '"It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you\'ll do things differently."',
+          source:
+            "Con trai Howard kể lại, 1991; câu sau theo sách The Tao of Warren Buffett, 2006",
+        },
+        {
+          text: '"When you get to my age, you\'ll really measure your success in life by how many of the people you want to have love you actually do love you."',
+          source: "Nói chuyện với sinh viên, trích trong The Snowball, 2008",
+        },
+        {
+          text: '"Someone\'s sitting in the shade today because someone planted a tree a long time ago." 🌳',
+          source: "Trích trong tiểu sử của Andrew Kilpatrick, 1992",
+        },
+      ],
+      tags: ["#Buffett", "#DanhNgôn"],
+      readMore: false,
+    },
     {
       title: "Tam Mao · Ba Sợi Tóc Giữa Nhân Gian",
       date: "21/7/2026",

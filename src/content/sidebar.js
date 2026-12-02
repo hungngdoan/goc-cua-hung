@@ -24,5 +24,5 @@ export const sidebarList = {
 export const statusLabels = {
   done: "Xong",
   open: "Đang làm",
-  ongoing: "Duy trì",
+  ongoing: "Đang làm dở",
 };
